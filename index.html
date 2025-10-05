@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Slavomíra Sendecká – Life & Relationship Coach</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Roboto', sans-serif; }
+    body { color: #333; line-height: 1.6; background: #fff; }
+
+    header {
+      background: #f5f5f5;
+      color: #111;
+      padding: 80px 20px;
+      text-align: center;
+      border-bottom: 4px solid #28a745; 
+    }
+    header h1 { font-family: 'Playfair Display', serif; font-size: 3rem; margin-bottom: 15px; }
+    header p { font-size: 1.3rem; margin-bottom: 30px; max-width: 600px; margin-left:auto; margin-right:auto; }
+    header a {
+      background: #28a745;
+      color: white;
+      padding: 15px 30px;
+      text-decoration: none;
+      font-weight: bold;
+      border-radius: 50px;
+      transition: 0.3s;
+    }
+    header a:hover { background: #1e7e34; }
+
+    section { padding: 80px 20px; max-width: 1000px; margin: auto; }
+    h2 { color: #28a745; margin-bottom: 30px; text-align: center; font-size: 2.2rem; }
+    p { margin-bottom: 15px; text-align: center; }
+
+    .services { display: flex; flex-wrap: wrap; justify-content: center; gap: 30px; }
+    .service {
+      flex: 1 1 280px;
+      border: 1px solid #ddd;
+      border-radius: 15px;
+      padding: 30px;
+      text-align: center;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      transition: 0.3s;
+      background: #fff;
+    }
+    .service:hover { transform: translateY(-5px); box-shadow: 0 6px 20px rgba(0,0,0,0.15); }
+
+    form { max-width: 500px; margin: auto; display: flex; flex-direction: column; gap: 20px; }
+    input, textarea, select { padding: 12px; border: 1px solid #ccc; border-radius: 8px; width: 100%; font-size: 1rem; }
+    button { background: #28a745; color: white; border: none; padding: 15px; border-radius: 50px; font-weight: bold; cursor: pointer; transition: 0.3s; font-size: 1.1rem; }
+    button:hover { background: #1e7e34; }
+
+    footer { background: #f5f5f5; text-align: center; padding: 25px; font-size: 0.9rem; margin-top: 50px; border-top: 4px solid #28a745; }
+
+    @media (max-width: 768px) {
+      .services { flex-direction: column; align-items: center; }
+      header h1 { font-size: 2.5rem; }
+      header p { font-size: 1.1rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Slavomíra Sendecká – Life & Relationship Coach</h1>
+    <p>Pomáham ľuďom nájsť rovnováhu po rozchode alebo rozvode a objaviť svoj plný potenciál.</p>
+    <a href="#kontakt">Objednať konzultáciu</a>
+  </header>
+
+  <section id="omne">
+    <h2>O mne</h2>
+    <p>Som certifikovaná koučka so skúsenosťami v life coachingu a pomoci ľuďom po rozchodoch či rozvodoch. Moja misia je pomôcť ti nájsť vnútornú rovnováhu a silu ísť vpred.</p>
+  </section>
+
+  <section id="sluzby">
+    <h2>Služby</h2>
+    <div class="services">
+      <div class="service">
+        <h3>Life Coaching</h3>
+        <p>Individuálne koučingové sedenia na osobný rozvoj a dosiahnutie cieľov.</p>
+      </div>
+      <div class="service">
+        <h3>Koučing pre rozvedených a rozídených</h3>
+        <p>Podpora pri preklenutí životných zmien a budovaní novej cesty.</p>
+      </div>
+      <div class="service">
+        <h3>Online konzultácie</h3>
+        <p>Flexibilné online sedenia, ktoré sa prispôsobia tvojmu rozvrhu.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="kontakt">
+    <h2>Kontakt / Objednávka konzultácie</h2>
+    <form action="mailto:slavka.sendecka.kouc@gmail.com" method="post" enctype="text/plain">
+      <input type="text" name="meno" placeholder="Tvoje meno" required>
+      <input type="email" name="email" placeholder="Tvoj e-mail" required>
+      <input type="tel" name="telefon" placeholder="Tvoj telefón" required>
+      <select name="sluzba" required>
+        <option value="" disabled selected>Vyber službu</option>
+        <option value="life">Life Coaching</option>
+        <option value="rozvody">Koučing pre rozvedených / rozídených</option>
+        <option value="online">Online konzultácia</option>
+      </select>
+      <textarea name="sprava" rows="5" placeholder="Tvoja správa / otázka" required></textarea>
+      <button type="submit">Odoslať objednávku</button>
+    </form>
+    <p style="text-align:center; margin-top:15px;">E-mail: slavka.sendecka.kouc@gmail.com | Tel: 0944112710</p>
+  </section>
+
+  <footer>
+    &copy; 2025 Slavomíra Sendecká – Life & Relationship Coach | Všetky práva vyhradené
+  </footer>
+
+</body>
+</html>
